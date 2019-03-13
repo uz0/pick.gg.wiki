@@ -28,7 +28,7 @@ _Создать свой турнир (Create a new tournament)_
 
 * Название турнира (Name)
 
-* Выбрать тип турнира? (Tournament (from list))
+* Выбрать турнир из списка доступных (Tournament from list)
 
 * Назначить цену на вход в турнир
 
