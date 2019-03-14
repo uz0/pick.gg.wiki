@@ -20,7 +20,7 @@
 # Главная страница (http://pick.gg/tournaments)
 
 
-Виды фильтров:
+**Виды фильтров:**
 
 * Tournament (from list) - по списку турниров
 
