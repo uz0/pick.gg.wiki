@@ -126,7 +126,7 @@ render() {
 
     <Modal />
     <Modal />
-    <Modal />
+    <Notification />
     <Preloader />
   </div>;
 }
