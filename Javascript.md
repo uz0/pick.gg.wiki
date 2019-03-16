@@ -147,3 +147,53 @@ render() {
   </div>;
 };
 ```
+
+### А также
+Всякие уязвимые места выносим из jsx в начала метода `render()`.
+Например это:
+```
+render() {
+  return <div>
+    <span>{moment(tournament.date).format('MM DD')}</span>
+  </div>;
+}
+```
+Должно быть переписано так:
+```
+render() {
+  const date = moment(tournament.date).format('MM DD');
+
+  return <div>
+    <span>{date}</span>
+  </div>;
+}
+```
+***
+Если в jsx используется несколько проверок, также выносим в переменную выше:
+```
+render() {
+  return <div>
+    {items && items.length > 0 && this.state.isLoaded &&
+      <p>...</p>
+    }
+  </div>;
+}
+```
+Переписываем так:
+```
+render() {
+  const isBlockShown = items && items.length > 0 && this.state.isLoaded;
+
+  return <div>
+    {isBlockShown &&
+      <p>...</p>
+    }
+  </div>;
+}
+```
+**Обратите внимание как оформляется проверка**
+```
+{rule &&
+  <Component />
+}
+```
