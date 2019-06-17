@@ -101,4 +101,5 @@ Endpoint: **/api/tournaments/:id/finalize**<br/>
 ## REWARD
 ### Получение списка наград пользователя
 Тип запроса: **GET**<br/>
-Endpoint: **/api/rewards/my** // достаём из токена _id и по нему получаем награды
+Endpoint: **/api/rewards/my**<br/>
+id пользователя можно достать из токена
