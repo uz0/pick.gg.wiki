@@ -1,7 +1,7 @@
 ## USER
 ### Авторизация пользователя через OAUTH
 Тип запроса: **POST**<br/>
-Endpoint: **/api/tournaments/tournament/oauth**
+Endpoint: **/api/tournaments/tournament/oauth**<br/>
 Если пользователя с данным email не существует, тогда создаём нового пользователя и авторизируем его
 
 ## TOURNAMENT
