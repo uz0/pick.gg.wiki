@@ -81,7 +81,11 @@ Endpoint: **/api/tournaments/:id**
 Тип запроса: **GET**<br/>
 Endpoint: **/api/tournaments/user/:id**
 
-### Принять участие в турнире
+### Предложить себя в качестве участника матча
+Тип запроса: **POST**<br/>
+Endpoint: **/api/tournaments/:id/apply**<br/>
+
+### Принять участие в турнире в качестве зрителя выбравшего свою фентези-команду
 Тип запроса: **POST**<br/>
 Endpoint: **/api/tournaments/:id/setup**<br/>
 Body:<br/>
