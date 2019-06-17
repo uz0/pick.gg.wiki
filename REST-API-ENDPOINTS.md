@@ -1,13 +1,40 @@
-## USER
+## AUTHENTICATION
 ### Авторизация пользователя через OAUTH
 Тип запроса: **POST**<br/>
-Endpoint: **/api/tournaments/tournament/oauth**<br/>
+Endpoint: **/api/authenticate/oauth**<br/>
 Если пользователя с данным email не существует, тогда создаём нового пользователя и авторизируем его
 
-## TOURNAMENT
+## USERS
+### Получение информации о пользователе
+Тип запроса: **GET**<br/>
+Endpoint: **/api/user/:id**<br/>
+Response:<br/>
+```javascript
+  {
+    imageUrl: string,
+    username: string,
+    summonerName: string,
+    regionId: regionId,
+    preferredPosition: 'adc' | 'mid' | 'top' | 'jungle' | 'supp',
+  }
+```
+
+### Редактирование пользователем информации о себе
+Тип запроса: **PUT**<br/>
+Endpoint: **/api/user/me**
+Body:<br/>
+```javascript
+  summonerName: string,
+  imageUrl: string,
+  about: string,
+  regionId: regionId,
+  prefferedPosition: 'adc' | 'mid' | 'top' | 'jungle' | 'supp',
+```
+
+## TOURNAMENTS
 ### Создание турнира
 Тип запроса: **POST**<br/>
-Endpoint: **/api/tournaments/tournament/**<br/>
+Endpoint: **/api/tournaments/**<br/>
 Body:<br/>
 ```javascript
 {
@@ -27,7 +54,7 @@ Body:<br/>
 
 ### Редактирование турнира
 Тип запроса: **PUT**<br/>
-Endpoint: **/api/tournaments/tournament/:id**<br/>
+Endpoint: **/api/tournaments/:id**<br/>
 Body:<br/>
 ```javascript
 {
@@ -48,7 +75,7 @@ Endpoint: **/api/tournaments/**
 
 ### Получение определённого турнира
 Тип запроса: **GET**<br/>
-Endpoint: **/api/tournaments/tournament/:id**
+Endpoint: **/api/tournaments/:id**
 
 ### Получение списка турниров юзера
 Тип запроса: **GET**<br/>
@@ -56,7 +83,7 @@ Endpoint: **/api/tournaments/user/:id**
 
 ### Принять участие в турнире
 Тип запроса: **POST**<br/>
-Endpoint: **/api/tournaments/tournament/:id/setup**<br/>
+Endpoint: **/api/tournaments/:id/setup**<br/>
 Body:<br/>
 ```javascript
 {
