@@ -35,14 +35,12 @@ Body:<br/>
 ```javascript
 {
   name: string,
-  description?: string,
-  url?: string,
-  imageUrl?: string,
-  startAt: Date, // предположительное ВРЕМЯ начала и день КОГДА будет проходить турнир
-  rewards: [{ rewardId, rewardPositionId }],
-  price: number,
+  description: string,
+  url: string,
+  imageUrl: string,
+  isReady: boolean, // отдельная кнопка
   summoners: [userId], // массив игроков, которые будут участвовать в матчах (их должно быть 10), по умолчанию [],
-  applicants: [userId], // игроки, которые хотят принять участие в турнире в качестве summoners, по умолчанию [],
+  applicants: [userId], // можно редактировать до начала турнира,
   viewers: [{ userId, summoners: [userId] }]
 }
 ```
