@@ -21,7 +21,7 @@ Response:<br/>
 
 ### Редактирование пользователем информации о себе
 Тип запроса: **PUT**<br/>
-Endpoint: **/api/user/me**
+Endpoint: **/api/user/me**<br/>
 Body:<br/>
 ```javascript
   summonerName: string,
