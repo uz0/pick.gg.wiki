@@ -103,3 +103,24 @@ Endpoint: **/api/tournaments/:id/finalize**<br/>
 Тип запроса: **GET**<br/>
 Endpoint: **/api/rewards/my**<br/>
 id пользователя можно достать из токена
+
+## ADMIN
+### Обновление данных о пользователе
+Тип запроса: **PUT**<br/>
+Endpoint: **/api/admin/user/:id**<br/>
+Body:<br/>
+```javascript
+  {
+    email: string,
+    username: string,
+    imageUrl: string,
+    username: string,
+    summonerName: string,
+    roles: 'admin' | 'streamer',
+    regionId: regionId,
+    preferredPosition: 'adc' | 'mid' | 'top' | 'jungle' | 'supp',
+  }
+```
+### Удалить пользователя
+Тип запроса: **DELETE**<br/>
+Endpoint: **/api/admin/user/:id**<br/>
