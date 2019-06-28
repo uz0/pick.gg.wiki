@@ -82,9 +82,15 @@ Endpoint: **/api/tournaments/:id**
 Endpoint: **/api/tournaments/user/:id**
 
 ### Предложить себя в качестве участника матча
-Тип запроса: **POST**<br/>
-Endpoint: **/api/tournaments/:id/apply**<br/>
+Тип запроса: **PATCH**<br/>
+Endpoint: **/api/tournaments/:id/attend**<br/>
 
+Принимает 
+```
+{
+  userId: ID
+}
+```
 ### Принять участие в турнире в качестве зрителя выбравшего свою фентези-команду
 Тип запроса: **POST**<br/>
 Endpoint: **/api/tournaments/:id/setup**<br/>
@@ -127,3 +133,5 @@ Endpoint: **/api/admin/user/:id**<br/>
 
 ### Реварды
 Нужно разобраться с процессом создания и распределения наград
+
+
